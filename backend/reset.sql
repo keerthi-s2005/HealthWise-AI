@@ -1,0 +1,2 @@
+-- Optional local MySQL root password reset template (replace placeholder before running locally)
+-- ALTER USER 'root'@'localhost' IDENTIFIED BY 'replace-with-local-mysql-password';
